@@ -1,0 +1,15 @@
+Conclusiones del Proyecto de Automatización E2E — PARABANK
+
+Se implementó la automatización de pruebas E2E utilizando Serenity BDD con el patrón Screenplay.
+Se crearon pruebas para las funcionalidades solicitadas: Registro de usuario, Login, Retiro de dinero y
+   Transferencia entre cuentas.
+Los escenarios fueron modelados en Gherkin (Cucumber) para mantener claridad y trazabilidad.
+Se implementaron Tasks reutilizables para el registro y retiro.
+Se identificaron inconvenientes con la funcionalidad del Login, por lo que para realizar el
+   retiro/transferencia se realiza a través del registro de un nuevo usuario en cada ejecución.
+Para evitar conflictos de usuarios ya existentes, se creó un mecanismo que genera usuarios dinámicos
+   con sufijo aleatorio en cada ejecución.
+El retiro se realiza a través de la funcionalidad de Transferenc
+
+
+
